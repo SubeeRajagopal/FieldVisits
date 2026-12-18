@@ -74,7 +74,7 @@ git add .
 git commit -m "Initial commit: FieldRoam offline-first Android field visits app"
 
 # 4. Add your remote repository URL (replace with your GitHub/GitLab URL)
-git remote add origin https://github.com/your-username/FieldRoam.git
+git remote add origin https://github.com/subashini/FieldRoam.git
 
 # 5. Push to remote
 git branch -M main
